@@ -69,7 +69,7 @@ Este projeto tem como objetivo demonstrar de forma clara os dados do comércio e
 | 02                | 10/11/2025 | feito  | [MVP](MVP/Sprint2.md)  |
 | 03                | 24/11/2025 | feito  | [MVP](MVP/Sprint3.md)  |
 | Cliente (Cavali)  | 01/12/2025 | feito  | [MVP](MVP/Sprint3.md)  |
-| Feira de Soluções | 04/12/2025 | a fazer  | [MVP](https://github.com/GRUPO-2-API-MAC-AERO/GitHubAPI.git)  |
+| Feira de Soluções | 04/12/2025 | feito  | [MVP](https://github.com/GRUPO-2-API-MAC-AERO/GitHubAPI.git)  |
 
 
 
