@@ -37,7 +37,7 @@
 | Sprint | Entregas Principais                          | Status   |
 |--------|----------------------------------------------|----------|
 | 03     | Novo DashBoard com os municípios             | Concluído|
-| 03     | Entrega do projeto ao cliente                | Em andamento |
+| 03     | Entrega do projeto ao cliente                | Concluído|
 
 ---
 
